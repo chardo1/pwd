@@ -9,3 +9,5 @@ El CMS permite crear 2 secciones IDENTICAS sin dar ningun error.
 El diseño de la pagina es incomodo para el usuario.
 
 En dispositivos moviles el contenido se ve muy pequeño, se podrian agrandar las letras y optimizar la pagina en general para dar una mejor experiencia al usuario.
+
+El CMS es CERO intuitivo
